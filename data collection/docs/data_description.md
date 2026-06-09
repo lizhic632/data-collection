@@ -5,11 +5,11 @@ Collection method: API only
 Time: Collection date: May 8–10, 2026. 
       Data time period: January 1 – March 31, 2026
 Data overview:
-  Number of observations 702 rows 
+  Number of observations 698 rows 
   variables 20 columns
-  treatment: 352 AI contest videos
-  control:350 traditional videos
-  professional creators: 597 
+  treatment: 349 AI contest videos
+  control: 349 traditional videos
+  professional creators: 593 
   Amateur enthusiasts: 105 videos
 Variable descriptions:  
  Variable Name  Type  Description                      Example Value
